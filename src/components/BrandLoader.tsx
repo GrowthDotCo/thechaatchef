@@ -37,7 +37,7 @@ export default function BrandLoader() {
       <div className="brand-loader__content">
         <div className="brand-loader__mark">
           <span className="brand-loader__orbit" />
-          <img src="/assets/Mainlogo.jpeg" alt="" />
+          <img src="/assets/chaat-chef-mark.svg" alt="" />
         </div>
         <p>THE CHAAT CHEF <span>&amp; CO.</span></p>
         <div className="brand-loader__track"><span /></div>
