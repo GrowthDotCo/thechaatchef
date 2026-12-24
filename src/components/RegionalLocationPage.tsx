@@ -1,7 +1,9 @@
+import type { ReactNode } from "react";
+
 type RegionalLocationPageProps = {
   region: string;
   eyebrow: string;
-  headline: string;
+  headline: ReactNode;
   intro: string;
   detailTitle: string;
   detail: string;
